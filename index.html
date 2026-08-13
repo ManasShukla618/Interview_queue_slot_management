@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interview Queue Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Heading -->
+        <header>
+            <h1>Interview Queue & Slot Management</h1>
+            <p>Manage club interviews in real time</p>
+        </header>
+
+
+        <!-- Candidate Registration Section -->
+        <section class="candidate-form">
+
+            <h2>Candidate Registration</h2>
+
+            <form id="candidateForm">
+
+                <!-- Name -->
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        placeholder="Enter your name"
+                        required
+                    >
+                </div>
+
+
+                <!-- Roll Number -->
+                <div class="form-group">
+                    <label for="rollNumber">Roll Number</label>
+                    <input 
+                        type="text" 
+                        id="rollNumber" 
+                        placeholder="Enter roll number"
+                        required
+                    >
+                </div>
+
+
+                <!-- Applied Role -->
+                <div class="form-group">
+                    <label for="role">Applied Role</label>
+
+                    <select id="role" required>
+                        <option value="">Select Role</option>
+                        <option value="Web Developer">Web Developer</option>
+                        <option value="Java Developer">Java Developer</option>
+                        <option value="UI/UX Designer">UI/UX Designer</option>
+                        <option value="Content Writer">Content Writer</option>
+                        <option value="Event Manager">Event Manager</option>
+                    </select>
+                </div>
+
+
+                <!-- Submit Button -->
+                <button type="submit">
+                    Join Queue
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Current Interview Section -->
+        <section class="current-interview">
+
+            <h2>Currently Being Interviewed</h2>
+
+            <div id="currentCandidate">
+
+                <p>No candidate is currently being interviewed.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Waiting Queue Section -->
+        <section class="waiting-queue">
+
+            <h2>Live Waiting List</h2>
+
+            <div id="queueList">
+
+                <p>No candidates in the queue.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Interviewer/Admin Section -->
+        <section class="admin-panel">
+
+            <h2>Interviewer Panel</h2>
+
+            <button id="callNextBtn">
+                Call Next Candidate
+            </button>
+
+        </section>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
